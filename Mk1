@@ -1,0 +1,12 @@
+lib/
+ ├── main.dart
+ ├── models/
+ │     └── user_model.dart
+ ├── screens/
+ │     ├── cadastro_screen.dart
+ │     ├── dashboard_screen.dart
+ │     └── registro_screen.dart
+ ├── services/
+ │     └── storage_service.dart
+ └── widgets/
+       └── progress_card.dart
